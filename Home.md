@@ -14,7 +14,7 @@ This application is developed in Java using Apache NetBeans 20 and was initiated
 
 2. **Installation**: 
    - Download the project zip file.
-   - Create a new folder and transfer all files and folders from the zip into this folder. Alternatively, move the zip file to the desired location and use the 'Extract Here' option.
+   - Create a new folder and transfer all files and folders from the zip into this folder. Alternatively, move the zip file to the desired location and use the 'Extract\ Folder' option.
 
 3. **Launching the Application**: 
    - Execute 'MrAssettoManager Launcher.exe', a batch script that performs compatibility checks and launches the manager. This approach prevents the command prompt from remaining open. The batch file contains:
