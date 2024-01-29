@@ -88,3 +88,4 @@ This application is developed in Java using Apache NetBeans 20 and was initiated
          PromptToInstallJRE
      End If
      ```
+### The Server Manager now should have started. [For More Help Click Here](https://github.com/j117mw3/Mr.Assetto-Server-Manager/wiki/0.-Creating-and-Loading-Servers)
