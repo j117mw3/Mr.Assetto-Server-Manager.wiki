@@ -1,4 +1,4 @@
-### Troubleshooting: Application Not Starting
+## Troubleshooting: Application Not Starting
 
 #### Identifying the Issue with Java
 - **Java Version Issue**: If the application isn't starting, the most common issue is related to the Java version installed on your system. The application requires a specific version of Java to run correctly.
@@ -14,7 +14,7 @@
 - **File Extraction**: Verify that all application files have been correctly extracted from the downloaded package and that no files were accidentally moved or deleted.
 - **Path Variable**: Check your system's path variable to ensure that the JDK path is prioritized over the JRE. This ensures that the JDK is used by default when running Java applications.
 
-### Troubleshooting: Application Not Working as Expected
+## Troubleshooting: Application Not Working as Expected
 
 #### Compatibility Concerns
 - **JDK Version Conflicts**: Using an older version of JDK might lead to compatibility issues. Although the script aims to address this by prompting for JDK 19.0.1 installation, older JDK versions present on your system might cause conflicts.
