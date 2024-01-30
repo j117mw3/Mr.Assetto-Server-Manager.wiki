@@ -1,26 +1,3 @@
-# Starting and Stopping the Server
-
-The 'Starting and Stopping the Server' feature in your application allows for control and monitoring of an Assetto Corsa server.
-
-## Features
-
-### Starting the Server
-
-- **Server Validation**: Checks if a valid Assetto Corsa server (`AssettoServer.exe`) is present in the selected directory.
-- **Server Verification Process**: Executes a test command to ensure server operability and marks it as verified upon success.
-- **Starting the Server**: Launches the server as a new process if it's verified and not already running. The UI updates to reflect the server's active status.
-- **Output Monitoring**: Captures and displays the server's output stream for runtime monitoring.
-
-### Stopping the Server
-
-- **Server Shutdown**: Terminates the server process and updates the UI to indicate the server has stopped.
-- **Server Status Update**: The application updates the server's status to 'not running' after stopping.
-
-### Monitoring Server Status
-
-- **Status Check**: Regularly verifies if `AssettoServer.exe` is operational and updates the server status on the UI.
-- **UI Feedback**: Displays the server's current status with color coding for clarity (green for running, yellow for verification needed, red for stopped).
-
 ## User Instructions
 
 ### How to Start the Server
@@ -45,4 +22,25 @@ The 'Starting and Stopping the Server' feature in your application allows for co
 - **Regular Server Checks**: Regularly check the server status for operational continuity.
 - **Monitor Output for Insights**: Keep an eye on the server's output stream for real-time information and potential issues.
 - **Respond to UI Feedback**: Use the color-coded feedback on the UI to understand the server's current state quickly.
+---
+## Starting and Stopping the Server
+
+The 'Starting and Stopping the Server' feature in your application allows for control and monitoring of an Assetto Corsa server.
+
+### Starting the Server
+
+- **Server Validation**: Checks if a valid Assetto Corsa server (`AssettoServer.exe`) is present in the selected directory.
+- **Server Verification Process**: Executes a test command to ensure server operability and marks it as verified upon success.
+- **Starting the Server**: Launches the server as a new process if it's verified and not already running. The UI updates to reflect the server's active status.
+- **Output Monitoring**: Captures and displays the server's output stream for runtime monitoring.
+
+### Stopping the Server
+
+- **Server Shutdown**: Terminates the server process and updates the UI to indicate the server has stopped.
+- **Server Status Update**: The application updates the server's status to 'not running' after stopping.
+
+### Monitoring Server Status
+
+- **Status Check**: Regularly verifies if `AssettoServer.exe` is operational and updates the server status on the UI.
+- **UI Feedback**: Displays the server's current status with color coding for clarity (green for running, yellow for verification needed, red for stopped).
 ---
